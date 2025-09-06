@@ -1,0 +1,24 @@
+2025-03-20 14:09:03.235 [info] (Client) Pylance async client (2025.3.2) started with python extension (2025.2.0)
+2025-03-20 14:09:03.916 [info] [Info  - 2:09:03 PM] (936) Server root directory: file:///home/shubhamvasisth/.vscode/extensions/ms-python.vscode-pylance-2025.3.2/dist
+2025-03-20 14:09:03.916 [info] [Info  - 2:09:03 PM] (936) Pylance language server 2025.3.2 (pyright version 1.1.396, commit 3e2236a7) starting
+2025-03-20 14:09:03.942 [info] [Info  - 2:09:03 PM] (936) Starting service instance "<default>"
+2025-03-20 14:09:03.971 [info] [Info  - 2:09:03 PM] (936) Setting environmentName for service "<default>": "3.11.2 (global)"
+2025-03-20 14:09:03.972 [info] [Info  - 2:09:03 PM] (936) Setting pythonPath for service "<default>": "/bin/python3"
+2025-03-20 14:09:03.972 [info] [Info  - 2:09:03 PM] (936) No include entries specified; assuming /<default workspace root>
+2025-03-20 14:09:03.973 [info] [Info  - 2:09:03 PM] (936) Auto-excluding **/node_modules
+2025-03-20 14:09:03.973 [info] [Info  - 2:09:03 PM] (936) Auto-excluding **/__pycache__
+2025-03-20 14:09:03.973 [info] [Info  - 2:09:03 PM] (936) Auto-excluding **/.*
+2025-03-20 14:09:04.005 [info] [Info  - 2:09:04 PM] (936) Assuming Python version 3.11.2.final.0
+2025-03-20 14:09:04.054 [info] [Error - 2:09:04 PM] (936) File or directory "/<default workspace root>" does not exist.
+2025-03-20 14:09:04.055 [info] [Info  - 2:09:04 PM] (936) No source files found.
+2025-03-20 14:09:04.090 [info] [Info  - 2:09:04 PM] (936) Setting environmentName for service "<default>": "3.11.2 (global)"
+2025-03-20 14:09:04.090 [info] [Info  - 2:09:04 PM] (936) Setting pythonPath for service "<default>": "/bin/python3"
+2025-03-20 14:09:04.090 [info] [Info  - 2:09:04 PM] (936) No include entries specified; assuming /<default workspace root>
+2025-03-20 14:09:04.090 [info] [Info  - 2:09:04 PM] (936) Auto-excluding **/node_modules
+2025-03-20 14:09:04.091 [info] [Info  - 2:09:04 PM] (936) Auto-excluding **/__pycache__
+2025-03-20 14:09:04.091 [info] [Info  - 2:09:04 PM] (936) Auto-excluding **/.*
+2025-03-20 14:09:04.116 [info] [Info  - 2:09:04 PM] (936) Assuming Python version 3.11.2.final.0
+2025-03-20 14:09:04.226 [info] [Error - 2:09:04 PM] (936) File or directory "/<default workspace root>" does not exist.
+2025-03-20 14:09:04.227 [info] [Info  - 2:09:04 PM] (936) No source files found.
+2025-03-20 14:09:04.587 [info] [Info  - 2:09:04 PM] (936) Background analysis(1) root directory: file:///home/shubhamvasisth/.vscode/extensions/ms-python.vscode-pylance-2025.3.2/dist
+2025-03-20 14:09:04.589 [info] [Info  - 2:09:04 PM] (936) Background analysis(1) started

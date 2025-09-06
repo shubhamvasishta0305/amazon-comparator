@@ -1,0 +1,8 @@
+2025-03-20 14:05:42.720 [error] #2: https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - error POST Failed to fetch
+2025-03-20 14:07:55.946 [error] #3: https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - error POST Failed to fetch
+2025-03-20 14:08:27.836 [error] #5: https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - error POST Canceled
+2025-03-20 14:08:27.836 [error] #4: https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - error POST Canceled
+2025-03-21 08:02:29.119 [error] #31: https://main.vscode-cdn.net/extensions/chat.json - error GET Failed to fetch
+2025-03-21 08:02:29.125 [error] #32: https://www.vscode-unpkg.net/_gallery/ms-python/debugpy/latest - error GET Failed to fetch
+2025-03-21 08:02:29.125 [error] #33: https://www.vscode-unpkg.net/_gallery/ms-python/vscode-pylance/latest - error GET Failed to fetch
+2025-03-21 08:02:29.126 [error] #34: https://www.vscode-unpkg.net/_gallery/ms-python/python/latest - error GET Failed to fetch

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon Product Comparator</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { display: flex; gap: 20px; }
+        .product-box { border: 1px solid #ddd; padding: 15px; width: 45%; }
+        img { max-width: 100%; height: auto; }
+        h2 { font-size: 20px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Amazon Product Comparator</h1>
+    <form method="POST">
+        <label>Product 1 URL:</label><br>
+        <input type="text" name="url1" size="80"><br><br>
+
+        <label>Product 2 URL:</label><br>
+        <input type="text" name="url2" size="80"><br><br>
+
+        <button type="submit">Compare</button>
+    </form>
+
+    <div class="container">
+        {% if product1 %}
+        <div class="product-box">
+            <h2>{{ product1.Title }}</h2>
+            {% if product1.Image %}
+                <img src="{{ product1.Image }}" alt="Product Image">
+            {% endif %}
+            <p><b>Price:</b> {{ product1.Price }}</p>
+            <p><b>Rating:</b> {{ product1.Rating }}</p>
+            <p><b>Description:</b> {{ product1.Description }}</p>
+            <h3>Details:</h3>
+            <ul>
+                {% for key, value in product1.Details.items() %}
+                    <li><b>{{ key }}:</b> {{ value }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+
+        {% if product2 %}
+        <div class="product-box">
+            <h2>{{ product2.Title }}</h2>
+            {% if product2.Image %}
+                <img src="{{ product2.Image }}" alt="Product Image">
+            {% endif %}
+            <p><b>Price:</b> {{ product2.Price }}</p>
+            <p><b>Rating:</b> {{ product2.Rating }}</p>
+            <p><b>Description:</b> {{ product2.Description }}</p>
+            <h3>Details:</h3>
+            <ul>
+                {% for key, value in product2.Details.items() %}
+                    <li><b>{{ key }}:</b> {{ value }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
+

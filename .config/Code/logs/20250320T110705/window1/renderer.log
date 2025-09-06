@@ -1,0 +1,5 @@
+2025-03-20 11:07:06.632 [info] Started local extension host with pid 439.
+2025-03-20 11:07:07.312 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-03-20 11:07:09.873 [info] [perf] Render performance baseline is 21ms
+2025-03-20 11:07:26.480 [error] No default agent contributed: CodeExpectedError: No default agent contributed
+    at FXe.U (vscode-file://vscode-app/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:1960:25292)

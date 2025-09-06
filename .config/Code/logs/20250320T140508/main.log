@@ -1,0 +1,15 @@
+2025-03-20 14:05:09.164 [info] update#setState idle
+2025-03-20 14:05:39.055 [info] update#setState checking for updates
+2025-03-20 14:05:39.139 [info] update#setState idle
+2025-03-20 15:03:00.738 [warning] No ptyHost heartbeat after 6 seconds
+2025-03-20 20:35:42.504 [warning] No ptyHost heartbeat after 6 seconds
+2025-03-20 20:35:42.531 [info] update#setState checking for updates
+2025-03-20 20:35:50.235 [info] update#setState idle
+2025-03-20 21:16:16.649 [warning] No ptyHost heartbeat after 6 seconds
+2025-03-21 08:02:27.487 [warning] No ptyHost heartbeat after 6 seconds
+2025-03-21 08:02:27.504 [info] update#setState checking for updates
+2025-03-21 08:02:29.111 [error] #5: https://update.code.visualstudio.com/api/update/linux-x64/stable/ddc367ed5c8936efe395cffeec279b04ffd7db78 - error undefined net::ERR_NETWORK_CHANGED
+2025-03-21 08:02:29.112 [error] Error: net::ERR_NETWORK_CHANGED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:118774)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-03-21 08:02:29.117 [info] update#setState idle
